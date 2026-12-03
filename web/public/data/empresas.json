@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-01T23:59",
+ "generado": "2026-12-03T05:13",
  "ventana_dias": 180,
- "revisadas": 29,
+ "revisadas": 28,
  "pendientes": 0,
  "empresas": [
   {
@@ -991,33 +991,6 @@
    "accion": "descarta",
    "resumen": "PLEMCAT debe instalar cajas nido y restaurar hábitat de Cymodocea nodosa en la zona de Roses (Girona) como compensación ambiental",
    "cita": "",
-   "metodo": "groq:openai/gpt-oss-120b",
-   "version": "1-ec04a1e6"
-  },
-  {
-   "id": "BOE-A-2026-12162",
-   "fecha": "2026-06-05",
-   "titulo": "Resolución de 22 de mayo de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula declaración de impacto ambiental del anteproyecto «Ampliación de la EDAR de Murcia-Este. T.M. Murcia».",
-   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12162",
-   "promotor": "Confederación Hidrográfica del Segura",
-   "proyecto": "Ampliación de la EDAR de Murcia-Este",
-   "tipo": "infraestructura",
-   "ubicacion": "Murcia, Región de Murcia",
-   "medidas": [
-    {
-     "texto": "Restauración y revegetación de las superficies afectadas tras la obra",
-     "superficie_ha": null
-    },
-    {
-     "texto": "Protección y trasplante de ejemplares arbóreos en el límite de la zona de obra",
-     "superficie_ha": null
-    }
-   ],
-   "superficie_total_ha": null,
-   "encaje": 20,
-   "accion": "descarta",
-   "resumen": "Confederación Hidrográfica del Segura debe restaurar y revegetar superficies tras la ampliación de la EDAR en Murcia",
-   "cita": "El anteproyecto prevé la restauración y revegetación de las superficies afectadas que queden libres después de las obras, estableciendo un programa de mantenimiento de la nueva vegetación implantada que asegure su enraizamiento y desarrollo",
    "metodo": "groq:openai/gpt-oss-120b",
    "version": "1-ec04a1e6"
   },
