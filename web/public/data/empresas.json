@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-04T06:04",
+ "generado": "2026-12-05T14:29",
  "ventana_dias": 180,
- "revisadas": 28,
+ "revisadas": 29,
  "pendientes": 0,
  "empresas": [
   {
@@ -1026,6 +1026,24 @@
    "encaje": 0,
    "accion": "descarta",
    "resumen": "No hay medidas de restauración vinculadas al proyecto fotovoltaico en Valencia",
+   "cita": "",
+   "metodo": "groq:openai/gpt-oss-120b",
+   "version": "1-ec04a1e6"
+  },
+  {
+   "id": "BOE-A-2026-25542",
+   "fecha": "2026-12-04",
+   "titulo": "Resolución de 19 de noviembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se corrigen errores en la de 31 de agosto de 2026, por la que se formula declaración de impacto ambiental del proyecto «Parques fotovoltaicos Breña, Cerroblanco, Torviscal y Majales para su hibridación con los parques eólicos existentes Breña, Cerroblanco, Torviscal y Majales, en la provincia de Albacete».",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25542",
+   "promotor": "",
+   "proyecto": "Parques fotovoltaicos Breña Cerroblanco Torviscal Majales",
+   "tipo": "hibrido",
+   "ubicacion": "Albacete, Castilla-La Mancha",
+   "medidas": [],
+   "superficie_total_ha": null,
+   "encaje": 0,
+   "accion": "descarta",
+   "resumen": "Proyecto híbrido en Albacete sin medidas de revegetación o restauración para la ONG",
    "cita": "",
    "metodo": "groq:openai/gpt-oss-120b",
    "version": "1-ec04a1e6"
