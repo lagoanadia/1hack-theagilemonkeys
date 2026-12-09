@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-08T16:51",
+ "generado": "2026-12-09T19:05",
  "modo": "Groq (openai/gpt-oss-20b → openai/gpt-oss-120b)",
  "ventana_dias": 365,
- "revisadas": 5103,
- "descartadas": 5009,
+ "revisadas": 5110,
+ "descartadas": 5016,
  "descartes_por_motivo": {
-  "título (nominativa, convenio, beca...)": 2038,
-  "no es concurrencia competitiva": 1099,
+  "título (nominativa, convenio, beca...)": 2041,
+  "no es concurrencia competitiva": 1102,
   "plazo cerrado": 1008,
-  "sin relación ambiental": 744,
+  "sin relación ambiental": 745,
   "solo para empresas": 120
  },
  "llamadas_groq": {
